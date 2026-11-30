@@ -201,7 +201,7 @@ pw.Widget _cell(
     );
 
 pw.Widget _row(List<pw.Widget> cells) =>
-    pw.Row(textDirection: pw.TextDirection.rtl, children: cells);
+    pw.Row(children: cells);
 
 pw.Widget _tableHeader(_Spec sp) {
   const h = ['ردیف', 'شرح کالا / خدمات', 'تعداد', 'واحد', 'فی', 'مبلغ کل'];
@@ -232,7 +232,6 @@ pw.Widget _firstHeader(
   ].join('   |   ');
 
   final top = pw.Row(
-    textDirection: pw.TextDirection.rtl,
     crossAxisAlignment: pw.CrossAxisAlignment.center,
     children: [
       pw.SizedBox(
@@ -288,7 +287,6 @@ pw.Widget _firstHeader(
       crossAxisAlignment: pw.CrossAxisAlignment.start,
       children: [
         pw.Row(
-          textDirection: pw.TextDirection.rtl,
           children: [
             pw.Expanded(
               flex: 3,
@@ -336,7 +334,6 @@ pw.Widget _contHeader(
     crossAxisAlignment: pw.CrossAxisAlignment.stretch,
     children: [
       pw.Row(
-        textDirection: pw.TextDirection.rtl,
         children: [
           pw.Expanded(
             child: _t(s.title, sp.titleFs - 3, bold: true, maxLines: 1),
@@ -380,7 +377,6 @@ pw.Widget _bottom(InvoiceData inv, Seller s, _Spec sp) {
             padding: const pw.EdgeInsets.symmetric(horizontal: 5, vertical: 3),
             color: r[0] == 'جمع کل فاکتور' ? PdfColors.grey300 : null,
             child: pw.Row(
-              textDirection: pw.TextDirection.rtl,
               children: [
                 _t(r[0], sp.fs, bold: r[0] == 'جمع کل فاکتور'),
                 pw.Spacer(),
@@ -421,13 +417,11 @@ pw.Widget _bottom(InvoiceData inv, Seller s, _Spec sp) {
     crossAxisAlignment: pw.CrossAxisAlignment.stretch,
     children: [
       pw.Row(
-        textDirection: pw.TextDirection.rtl,
         crossAxisAlignment: pw.CrossAxisAlignment.start,
         children: [right, pw.SizedBox(width: 10), totals],
       ),
       pw.SizedBox(height: 10),
       pw.Row(
-        textDirection: pw.TextDirection.rtl,
         children: [sig(s.signSeller), pw.SizedBox(width: 10), sig(s.signBuyer)],
       ),
       pw.SizedBox(height: 4),
