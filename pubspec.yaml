@@ -1,0 +1,32 @@
+name: faktor_saz
+description: برنامه فاکتورساز فارسی (راست‌به‌چپ) با خروجی PDF و چاپ
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  pdf: ^3.10.0
+  printing: ^5.12.0
+  image_picker: ^1.0.0
+  image: ^4.0.0
+  shared_preferences: ^2.2.0
+  shamsi_date: ^1.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fonts/BNazanin.ttf
+    - assets/fonts/BNazanin-Bold.ttf
+  fonts:
+    - family: BNazanin
+      fonts:
+        - asset: assets/fonts/BNazanin.ttf
+        - asset: assets/fonts/BNazanin-Bold.ttf
+          weight: 700
